@@ -1,0 +1,209 @@
+{
+  "generated_at": "2026-12-05T03:49:41+00:00",
+  "days": 30,
+  "window": [
+    "2026-12-05T00:00:00+00:00",
+    "2027-01-04T00:00:00+00:00"
+  ],
+  "plan_pages": {
+    "sentinel-1": "https://sentinels.copernicus.eu/web/sentinel/copernicus/sentinel-1/acquisition-plans",
+    "sentinel-2": "https://sentinels.copernicus.eu/web/sentinel/copernicus/sentinel-2/acquisition-plans",
+    "landsat": "https://landsat.usgs.gov/landsat_acq",
+    "nisar": "https://science.nasa.gov/mission/nisar/data/"
+  },
+  "lookback_days": {
+    "sentinel-1": 2,
+    "sentinel-2": 2,
+    "nisar": 3,
+    "landsat": 11,
+    "modis": 2,
+    "viirs": 2,
+    "sentinel-3": 2
+  },
+  "n_passes": 43770,
+  "sensors": {
+    "nisar": 38474,
+    "sentinel-1": 3285,
+    "sentinel-2": 2011
+  },
+  "platforms": {
+    "NISAR": 38474,
+    "S1C": 1857,
+    "S1D": 1428,
+    "S2B": 1096,
+    "S2C": 586,
+    "S2A": 329
+  },
+  "sources": {
+    "sentinel-1": "https://sentinels.copernicus.eu/web/sentinel/copernicus/sentinel-1/acquisition-plans",
+    "sentinel-2": "https://sentinels.copernicus.eu/web/sentinel/copernicus/sentinel-2/acquisition-plans",
+    "nisar": "https://assets.science.nasa.gov/content/dam/science/missions/nisar/kmz/NISAR_ROP358_TFDB_ObservationPlan_CY2026-20260305.kmz",
+    "landsat": "https://landsat.usgs.gov/sites/default/files/landsat_acq/assets/json"
+  },
+  "orbital_elements": [
+    "Aqua",
+    "L8",
+    "L9",
+    "N20",
+    "N21",
+    "NISAR",
+    "S1A",
+    "S1C",
+    "S1D",
+    "S2A",
+    "S2B",
+    "S2C",
+    "S3A",
+    "S3B",
+    "SNPP",
+    "Terra"
+  ],
+  "postprocessing": {
+    "nisar_observed_outlines": 33177,
+    "s1_direction_from_orbit": 3285,
+    "s1_direction_filled": 0,
+    "s1_direction_left_blank": 0,
+    "geometry_fixed_or_split": 295,
+    "geometry_fix_failed": 0,
+    "landsat_observed_outlines": 11549,
+    "landsat_scenes": 95848,
+    "landsat_timing": {
+      "orbit": 95737,
+      "formula": 111
+    },
+    "sin_tiles": 460,
+    "modis_tile_passes": {
+      "Terra": 43045,
+      "Aqua": 42755
+    },
+    "viirs_tile_passes": {
+      "N20": 53291,
+      "N21": 52987
+    },
+    "sentinel-3_tile_passes": {
+      "S3A": 26975,
+      "S3B": 26958
+    },
+    "projections": {
+      "sentinel-1": {
+        "to": "2027-12-05T00:00:00+00:00",
+        "platforms": {
+          "S1C": {
+            "from": "2026-12-26T16:50:32+00:00",
+            "base_from": "2026-12-14T16:50:32+00:00",
+            "repeat_days": 12
+          },
+          "S1D": {
+            "from": "2026-12-22T22:52:06+00:00",
+            "base_from": "2026-12-10T22:52:06+00:00",
+            "repeat_days": 12
+          }
+        }
+      },
+      "sentinel-2": {
+        "to": "2027-12-05T00:00:00+00:00",
+        "platforms": {
+          "S2A": {
+            "from": "2026-12-13T14:58:08.481000+00:00",
+            "base_from": "2026-11-23T14:58:08.481000+00:00",
+            "repeat_days": 20
+          },
+          "S2B": {
+            "from": "2026-12-21T14:27:46.033000+00:00",
+            "base_from": "2026-12-11T14:27:46.033000+00:00",
+            "repeat_days": 10
+          },
+          "S2C": {
+            "from": "2026-12-14T14:50:22.242000+00:00",
+            "base_from": "2026-12-04T14:50:22.242000+00:00",
+            "repeat_days": 10
+          }
+        }
+      },
+      "nisar": {
+        "to": "2027-12-05T00:00:00+00:00",
+        "platforms": {
+          "NISAR": {
+            "from": "2027-01-01T00:00:00+00:00",
+            "base_from": "2026-12-20T00:00:00+00:00",
+            "repeat_days": 12
+          }
+        }
+      },
+      "landsat": {
+        "to": "2027-12-05T00:00:00+00:00",
+        "platforms": {
+          "L8": {
+            "from": "2027-01-04T00:00:00+00:00",
+            "base_from": "2026-12-19T00:00:00+00:00",
+            "repeat_days": 16
+          },
+          "L9": {
+            "from": "2027-01-04T00:00:00+00:00",
+            "base_from": "2026-12-19T00:00:00+00:00",
+            "repeat_days": 16
+          }
+        }
+      },
+      "modis": {
+        "to": "2027-12-05T00:00:00+00:00",
+        "platforms": {},
+        "not_projected": {
+          "Aqua": "no longer on a repeating orbit (the same granule 16 days later lands hundreds of km away), so it is predicted from the orbit for the 30-day window only",
+          "Terra": "no longer on a repeating orbit (the same granule 16 days later lands hundreds of km away), so it is predicted from the orbit for the 30-day window only"
+        }
+      },
+      "viirs": {
+        "to": "2027-12-05T00:00:00+00:00",
+        "platforms": {
+          "N20": {
+            "from": "2027-01-04T00:00:00+00:00",
+            "base_from": "2026-12-19T00:00:00+00:00",
+            "repeat_days": 16
+          },
+          "N21": {
+            "from": "2027-01-04T00:00:00+00:00",
+            "base_from": "2026-12-19T00:00:00+00:00",
+            "repeat_days": 16
+          }
+        }
+      },
+      "sentinel-3": {
+        "to": "2027-12-05T00:00:00+00:00",
+        "platforms": {
+          "S3A": {
+            "from": "2027-01-04T00:00:00+00:00",
+            "base_from": "2026-12-08T00:00:00+00:00",
+            "repeat_days": 27
+          },
+          "S3B": {
+            "from": "2027-01-04T00:00:00+00:00",
+            "base_from": "2026-12-08T00:00:00+00:00",
+            "repeat_days": 27
+          }
+        }
+      }
+    },
+    "non_s1_simplified_deg": 0.01,
+    "s2_tiles": 56686,
+    "s2_tile_passes": 212357,
+    "s2_tile_timing": {
+      "orbit": 212357
+    },
+    "nisar_frames": 38474,
+    "nisar_timing": {
+      "orbit": 38280,
+      "formula": 194
+    }
+  },
+  "requested_sensors": [
+    "sentinel-1",
+    "sentinel-2",
+    "landsat",
+    "nisar",
+    "modis",
+    "viirs",
+    "sentinel-3"
+  ],
+  "missing_plan_files": []
+}
