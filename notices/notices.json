@@ -1,0 +1,746 @@
+{
+ "fetched_at": "2026-12-12T06:28:27+00:00",
+ "sources": {
+  "cdse": {
+   "label": "Copernicus Data Space Ecosystem news",
+   "url": "https://dataspace.copernicus.eu/rss.xml",
+   "ok": true,
+   "items": 50,
+   "fetched_at": "2026-12-12T06:28:27+00:00"
+  },
+  "earthdata": {
+   "label": "NASA Earthdata alerts and outages",
+   "url": "https://www.earthdata.nasa.gov/data/alerts-outages",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.earthdata.nasa.gov/data/alerts-outages",
+   "last_ok": "2026-11-28T06:24:09+00:00",
+   "kept": 16
+  },
+  "ospo": {
+   "label": "NOAA OSPO operational messages",
+   "url": "https://www.ospo.noaa.gov/operations/messages.html",
+   "ok": true,
+   "items": 101,
+   "fetched_at": "2026-12-12T06:28:27+00:00"
+  },
+  "usgs": {
+   "label": "USGS EROS data notifications",
+   "url": "https://www.usgs.gov/centers/eros/data-notifications",
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='www.usgs.gov', port=443): Read timed out. (read timeout=60)",
+   "last_ok": "2026-11-28T06:24:09+00:00",
+   "kept": 2
+  }
+ },
+ "items": [
+  {
+   "date": "2026-12-12",
+   "title": "Product Outage/Anomaly: Update #1 - NOAA-20 Data Delay - Issued December 12, 2026 0452Z",
+   "url": "https://www.ospo.noaa.gov/data/messages/2026/12/MSG_20261212_0452.html",
+   "source": "ospo",
+   "platforms": [
+    "N20"
+   ],
+   "missions": [
+    "viirs"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Product Outage/Anomaly: NOAA-20 Data Delay - Issued December 12, 2026 0357Z",
+   "url": "https://www.ospo.noaa.gov/data/messages/2026/12/MSG_20261212_0357.html",
+   "source": "ospo",
+   "platforms": [
+    "N20"
+   ],
+   "missions": [
+    "viirs"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-12-12",
+   "title": "Product Outage/Anomaly: JPSS NOAA-20 ATMS Data Delay - Issued: December 12, 2026 0327Z",
+   "url": "https://www.ospo.noaa.gov/data/messages/2026/12/MSG_20261212_0327.html",
+   "source": "ospo",
+   "platforms": [
+    "N20"
+   ],
+   "missions": [
+    "viirs"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-12-11",
+   "title": "What's new in openEO: Gamma0 RTC backscatter and accurate Sentinel-2 viewing angles",
+   "url": "https://dataspace.copernicus.eu/news/2026-12-11-whats-new-openeo-gamma0-rtc-backscatter-and-accurate-sentinel-2-viewing-angles",
+   "source": "cdse",
+   "platforms": [],
+   "missions": [
+    "s2"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Update #1: Product Outage/Anomaly: JPSS NOAA-20 ATMS Data Delay - Issued: December 09, 2026 1040Z",
+   "url": "https://www.ospo.noaa.gov/data/messages/2026/12/MSG_20261209_1040.html",
+   "source": "ospo",
+   "platforms": [
+    "N20"
+   ],
+   "missions": [
+    "viirs"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Product Outage/Anomaly: JPSS NOAA-20 ATMS Data Delay - Issued: December 09, 2026 0934Z",
+   "url": "https://www.ospo.noaa.gov/data/messages/2026/12/MSG_20261209_0934.html",
+   "source": "ospo",
+   "platforms": [
+    "N20"
+   ],
+   "missions": [
+    "viirs"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Product Outage/Anomaly: JPSS NOAA-20 ATMS Data Delay - Issued: December 07, 2026 1336Z",
+   "url": "https://www.ospo.noaa.gov/data/messages/2026/12/MSG_20261207_1336.html",
+   "source": "ospo",
+   "platforms": [
+    "N20"
+   ],
+   "missions": [
+    "viirs"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Copernicus Sentinel-3A unavailability notice for IP Manoeuvre #167 planned on 03/12/2026 [DOY 337]",
+   "url": "https://dataspace.copernicus.eu/news/2026-12-2-copernicus-sentinel-3a-unavailability-notice-ip-manoeuvre-167-planned-03122026-doy",
+   "source": "cdse",
+   "platforms": [
+    "S3A"
+   ],
+   "missions": [
+    "s3"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Product Outage/Anomaly: Update #1:JPSS NOAA-21 ATMS Data Delay - Issued: December 01, 2026 0924Z",
+   "url": "https://www.ospo.noaa.gov/data/messages/2026/12/MSG_20261201_0924.html",
+   "source": "ospo",
+   "platforms": [
+    "N21"
+   ],
+   "missions": [
+    "viirs"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Product Outage/Anomaly: Update #1:JPSS NOAA-20 ATMS Data Delay - Issued: December 01, 2026 0921Z",
+   "url": "https://www.ospo.noaa.gov/data/messages/2026/12/MSG_20261201_0921.html",
+   "source": "ospo",
+   "platforms": [
+    "N20"
+   ],
+   "missions": [
+    "viirs"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Product Outage/Anomaly: NOAA-20 and NOAA-21 Data Delay Due to McMurdo Maintenance - Issued: December 01, 2026 1428Z",
+   "url": "https://www.ospo.noaa.gov/data/messages/2026/12/MSG_20261201_1428.html",
+   "source": "ospo",
+   "platforms": [
+    "N20",
+    "N21"
+   ],
+   "missions": [
+    "viirs"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Product Outage/Anomaly: JPSS NOAA-21 ATMS Data Delay - Issued: December 01, 2026 0808Z",
+   "url": "https://www.ospo.noaa.gov/data/messages/2026/12/MSG_20261201_0808.html",
+   "source": "ospo",
+   "platforms": [
+    "N21"
+   ],
+   "missions": [
+    "viirs"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Product Outage/Anomaly: JPSS NOAA-20 ATMS Data Delay - Issued: December 01, 2026 0721Z",
+   "url": "https://www.ospo.noaa.gov/data/messages/2026/12/MSG_20261201_0721.html",
+   "source": "ospo",
+   "platforms": [
+    "N20"
+   ],
+   "missions": [
+    "viirs"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Product Outage/Anomaly: **UPDATE #1** NOAA-20 and NOAA-21 Data Delay Due to McMurdo Maintenance - Issued: December 02 2026 0028Z",
+   "url": "https://www.ospo.noaa.gov/data/messages/2026/12/MSG_20261201_1429.html",
+   "source": "ospo",
+   "platforms": [
+    "N20",
+    "N21"
+   ],
+   "missions": [
+    "viirs"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Product Outage/Anomaly: NOAA-20 and NOAA-21 Data Delay Due to McMurdo Maintenance - Issued November 30, 2026 1659Z",
+   "url": "https://www.ospo.noaa.gov/data/messages/2026/11/MSG_20261130_1659.html",
+   "source": "ospo",
+   "platforms": [
+    "N20",
+    "N21"
+   ],
+   "missions": [
+    "viirs"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Copernicus Sentinel-3A unavailability notice for the SRAL Calibration Sequence 3 planned on 30 November 2026 [DOY 334]",
+   "url": "https://dataspace.copernicus.eu/news/2026-11-30-copernicus-sentinel-3a-unavailability-notice-sral-calibration-sequence-3-planned-30",
+   "source": "cdse",
+   "platforms": [
+    "S3A"
+   ],
+   "missions": [
+    "s3"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Copernicus Sentinel-3A unavailability notice for CDE Power Cycle and Decontamination unplanned on 24/11/2026 [DOY 328]",
+   "url": "https://dataspace.copernicus.eu/news/2026-11-30-copernicus-sentinel-3a-unavailability-notice-cde-power-cycle-and-decontamination",
+   "source": "cdse",
+   "platforms": [
+    "S3A"
+   ],
+   "missions": [
+    "s3"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-11-24",
+   "title": "JPSS1/NOAA-20 AND JPSS2/NOAA-21 VIIRS processing delays from November 19, 2026",
+   "url": "https://www.earthdata.nasa.gov/data/alerts-outages/jpss1-noaa-20-jpss2-noaa-21-viirs-processing-delays-from-november-19-2026",
+   "source": "earthdata",
+   "resolved": "TBD",
+   "platforms": [
+    "N20",
+    "N21"
+   ],
+   "missions": [
+    "viirs"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-11-24",
+   "title": "Copernicus Sentinel-3B unavailability notice for Lunar Calibration planned between 24 November 2026 [DOY 327] and 25 November 2026 [DOY 328]",
+   "url": "https://dataspace.copernicus.eu/news/2026-11-24-copernicus-sentinel-3b-unavailability-notice-lunar-calibration-planned-between-24",
+   "source": "cdse",
+   "platforms": [
+    "S3B"
+   ],
+   "missions": [
+    "s3"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-11-20",
+   "title": "Copernicus Sentinel-2C Data Unavailability on 17 November 2026 - Update (resolved)",
+   "url": "https://dataspace.copernicus.eu/news/2026-11-20-copernicus-sentinel-2c-data-unavailability-17-november-2026-update-resolved",
+   "source": "cdse",
+   "platforms": [
+    "S2C"
+   ],
+   "missions": [
+    "s2"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-11-19",
+   "title": "Copernicus Sentinel-3B unavailability notice for the IP #169 Manoeuvre planned on 19 November 2026 [DOY 323]",
+   "url": "https://dataspace.copernicus.eu/news/2026-11-19-copernicus-sentinel-3b-unavailability-notice-ip-169-manoeuvre-planned-19-november",
+   "source": "cdse",
+   "platforms": [
+    "S3B"
+   ],
+   "missions": [
+    "s3"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-11-17",
+   "title": "Copernicus Sentinel-2C Data Unavailability on 17 November 2026",
+   "url": "https://dataspace.copernicus.eu/news/2026-11-17-copernicus-sentinel-2c-data-unavailability-17-november-2026",
+   "source": "cdse",
+   "platforms": [
+    "S2C"
+   ],
+   "missions": [
+    "s2"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-11-09",
+   "title": "JPSS1/NOAA-20 AND JPSS2/NOAA-21 VIIRS data gaps and processing delays from November 5, 2026",
+   "url": "https://www.earthdata.nasa.gov/data/alerts-outages/jpss1-noaa-20-jpss2-noaa-21-viirs-data-gaps-processing-delays-from-november-5",
+   "source": "earthdata",
+   "resolved": "TBD",
+   "platforms": [
+    "N20",
+    "N21"
+   ],
+   "missions": [
+    "viirs"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-11-09",
+   "title": "Copernicus Sentinel-3A unavailability notice for the OLCI S09 Calibration planned on 11 November 2026 [DOY 315]",
+   "url": "https://dataspace.copernicus.eu/news/2026-11-9-copernicus-sentinel-3a-unavailability-notice-olci-s09-calibration-planned-11",
+   "source": "cdse",
+   "platforms": [
+    "S3A"
+   ],
+   "missions": [
+    "s3"
+   ],
+   "lifecycle": false,
+   "cited": true
+  },
+  {
+   "date": "2026-11-03",
+   "title": "Temporary Geolocation Issue Affecting Sentinel-2B Products",
+   "url": "https://dataspace.copernicus.eu/news/2026-11-3-temporary-geolocation-issue-affecting-sentinel-2b-products",
+   "source": "cdse",
+   "platforms": [
+    "S2B"
+   ],
+   "missions": [
+    "s2"
+   ],
+   "lifecycle": false,
+   "cited": true
+  },
+  {
+   "date": "2026-11-03",
+   "title": "Delay in publication of Sentinel-1, Sentinel-2 and Sentinel-3 data on 01-11-2026 and 02-11-2026",
+   "url": "https://dataspace.copernicus.eu/news/2026-11-3-delay-publication-sentinel-1-sentinel-2-and-sentinel-3-data-01-11-2026",
+   "source": "cdse",
+   "platforms": [],
+   "missions": [
+    "s1",
+    "s2",
+    "s3"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-11-03",
+   "title": "Copernicus Sentinel-1 SAR dataset acquired without onboard FDBAQ compression",
+   "url": "https://dataspace.copernicus.eu/news/2026-11-3-copernicus-sentinel-1-sar-dataset-acquired-without-onboard-fdbaq-compression",
+   "source": "cdse",
+   "platforms": [],
+   "missions": [
+    "s1"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-11-01",
+   "title": "Cessation of Suomi National Polar-orbiting Partnership (S-NPP) data to users on November 02, 2026",
+   "url": "https://www.earthdata.nasa.gov/data/alerts-outages/cessation-suomi-national-polar-orbiting-partnership-s-npp-data-users-november",
+   "source": "earthdata",
+   "resolved": "2026-11-30",
+   "platforms": [
+    "SNPP"
+   ],
+   "missions": [
+    "viirs"
+   ],
+   "lifecycle": true,
+   "cited": false
+  },
+  {
+   "date": "2026-10-30",
+   "title": "VIIRS Processing Delay",
+   "url": "https://www.earthdata.nasa.gov/data/alerts-outages/viirs-processing-delay",
+   "source": "earthdata",
+   "resolved": "TBD",
+   "platforms": [],
+   "missions": [
+    "viirs"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-10-30",
+   "title": "Temporary rollback of the Sentinel-1 processor",
+   "url": "https://dataspace.copernicus.eu/news/2026-10-30-temporary-rollback-sentinel-1-processor",
+   "source": "cdse",
+   "platforms": [],
+   "missions": [
+    "s1"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-10-30",
+   "title": "NISAR Provisional Data Production Paused Oct. 23 - Nov. 6, 2026",
+   "url": "https://www.earthdata.nasa.gov/data/alerts-outages/nisar-provisional-data-production-paused-oct.-23-nov.-6-2026",
+   "source": "earthdata",
+   "resolved": "TBD",
+   "platforms": [
+    "NISAR"
+   ],
+   "missions": [
+    "nisar"
+   ],
+   "lifecycle": false,
+   "cited": true
+  },
+  {
+   "date": "2026-10-30",
+   "title": "Copernicus Sentinel-3B unavailability notice for OOP manoeuvre planned on 29/10/2026 [DOY 302]",
+   "url": "https://dataspace.copernicus.eu/news/2026-10-30-copernicus-sentinel-3b-unavailability-notice-oop-manoeuvre-planned-29102026-doy-302",
+   "source": "cdse",
+   "platforms": [
+    "S3B"
+   ],
+   "missions": [
+    "s3"
+   ],
+   "lifecycle": false,
+   "cited": true
+  },
+  {
+   "date": "2026-10-30",
+   "title": "Copernicus Sentinel-1D Data Unavailability on 28 October 2026",
+   "url": "https://dataspace.copernicus.eu/news/2026-10-30-copernicus-sentinel-1d-data-unavailability-28-october-2026",
+   "source": "cdse",
+   "platforms": [
+    "S1D"
+   ],
+   "missions": [
+    "s1"
+   ],
+   "lifecycle": false,
+   "cited": true
+  },
+  {
+   "date": "2026-10-29",
+   "title": "Suomi NPP Data Outage on October 28",
+   "url": "https://www.earthdata.nasa.gov/data/alerts-outages/suomi-npp-data-outage-october-28",
+   "source": "earthdata",
+   "resolved": "2026-10-29",
+   "platforms": [
+    "SNPP"
+   ],
+   "missions": [
+    "viirs"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-10-29",
+   "title": "Copernicus Sentinel-3B unavailability notice for Lunar Calibration planned on 29/10/2026 [DOY 302]",
+   "url": "https://dataspace.copernicus.eu/news/2026-10-29-copernicus-sentinel-3b-unavailability-notice-lunar-calibration-planned-29102026-doy",
+   "source": "cdse",
+   "platforms": [
+    "S3B"
+   ],
+   "missions": [
+    "s3"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-10-29",
+   "title": "Copernicus Sentinel-3A unavailability notice for OOP #164 planned on 29/10/2026 [DOY 302]",
+   "url": "https://dataspace.copernicus.eu/news/2026-10-29-copernicus-sentinel-3a-unavailability-notice-oop-164-planned-29102026-doy-302",
+   "source": "cdse",
+   "platforms": [
+    "S3A"
+   ],
+   "missions": [
+    "s3"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-10-27",
+   "title": "Copernicus Sentinel-1D Data Unavailability on October 26, 2026",
+   "url": "https://www.earthdata.nasa.gov/data/alerts-outages/copernicus-sentinel-1d-data-unavailability-october-26-2026",
+   "source": "earthdata",
+   "resolved": "2026-10-28",
+   "platforms": [
+    "S1D"
+   ],
+   "missions": [
+    "s1"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-10-27",
+   "title": "Copernicus Sentinel-1D Data Unavailability on 26 October 2026",
+   "url": "https://dataspace.copernicus.eu/news/2026-10-27-copernicus-sentinel-1d-data-unavailability-26-october-2026",
+   "source": "cdse",
+   "platforms": [
+    "S1D"
+   ],
+   "missions": [
+    "s1"
+   ],
+   "lifecycle": false,
+   "cited": true
+  },
+  {
+   "date": "2026-10-26",
+   "title": "Discontinuation of S-NPP VIIRS data availability - Impact on Sentinel-5P TROPOMI L2_NP* production",
+   "url": "https://dataspace.copernicus.eu/news/2026-10-26-discontinuation-s-npp-viirs-data-availability-impact-sentinel-5p-tropomi-l2np",
+   "source": "cdse",
+   "platforms": [
+    "SNPP"
+   ],
+   "missions": [
+    "viirs"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-10-20",
+   "title": "Newly acquired Landsat 8 and 9 data are currently unavailable",
+   "url": "https://www.usgs.gov/centers/eros/2026-10-20-new-landsat-8-9-product-availability-interruption",
+   "source": "usgs",
+   "platforms": [
+    "L8",
+    "L9"
+   ],
+   "missions": [
+    "landsat"
+   ],
+   "lifecycle": false,
+   "cited": true
+  },
+  {
+   "date": "2026-10-19",
+   "title": "Landsat 8 and 9 Level-2, U.S. ARD, and Level-3 products",
+   "url": "https://www.usgs.gov/centers/eros/2026-10-19-landsat-8-9-level-2-level-3-and-us-ard-product-delay",
+   "source": "usgs",
+   "platforms": [
+    "L8",
+    "L9"
+   ],
+   "missions": [
+    "landsat"
+   ],
+   "lifecycle": false,
+   "cited": true
+  },
+  {
+   "date": "2026-10-16",
+   "title": "VIIRS Data Product Processing Delay",
+   "url": "https://www.earthdata.nasa.gov/data/alerts-outages/viirs-data-product-processing-delay",
+   "source": "earthdata",
+   "resolved": "2026-10-23",
+   "platforms": [],
+   "missions": [
+    "viirs"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-09-01",
+   "title": "Version 2.0 VIIRS Dark Target Aerosol Collections LAADS DAAC Decommissioned",
+   "url": "https://www.earthdata.nasa.gov/data/alerts-outages/version-2.0-viirs-dark-target-aerosol-collections-laads-daac-decommissioned",
+   "source": "earthdata",
+   "resolved": "TBD",
+   "platforms": [],
+   "missions": [
+    "viirs"
+   ],
+   "lifecycle": true,
+   "cited": false
+  },
+  {
+   "date": "2026-08-03",
+   "title": "Suomi NPP VIIRS Data Outage / Anomaly on August 2, 2026",
+   "url": "https://www.earthdata.nasa.gov/data/alerts-outages/suomi-npp-viirs-data-outage-anomaly-august-2-2026",
+   "source": "earthdata",
+   "resolved": "TBD",
+   "platforms": [
+    "SNPP"
+   ],
+   "missions": [
+    "viirs"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-07-30",
+   "title": "VIIRS NOAA-21 Data Anomaly",
+   "url": "https://www.earthdata.nasa.gov/data/alerts-outages/viirs-noaa-21-data-anomaly",
+   "source": "earthdata",
+   "resolved": "2026-07-31",
+   "platforms": [
+    "N21"
+   ],
+   "missions": [
+    "viirs"
+   ],
+   "lifecycle": false,
+   "cited": true
+  },
+  {
+   "date": "2026-07-28",
+   "title": "NOAA-21 VIIRS Data Outage",
+   "url": "https://www.earthdata.nasa.gov/data/alerts-outages/noaa-21-viirs-data-outage",
+   "source": "earthdata",
+   "resolved": "TBD",
+   "platforms": [
+    "N21"
+   ],
+   "missions": [
+    "viirs"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-07-13",
+   "title": "Suomi NPP VIIRS Data Outage/Anomaly on July 10, 2026",
+   "url": "https://www.earthdata.nasa.gov/data/alerts-outages/suomi-npp-viirs-data-outage-anomaly-july-10-2026",
+   "source": "earthdata",
+   "resolved": "2026-07-27",
+   "platforms": [
+    "SNPP"
+   ],
+   "missions": [
+    "viirs"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-07-10",
+   "title": "Suomi NPP ATMS/CrIS Data Outage/Anomaly on July 10, 2026",
+   "url": "https://www.earthdata.nasa.gov/data/alerts-outages/suomi-npp-atms-cris-data-outage-anomaly-july-10-2026",
+   "source": "earthdata",
+   "resolved": "2026-07-20",
+   "platforms": [
+    "SNPP"
+   ],
+   "missions": [
+    "viirs"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-07-06",
+   "title": "The Residual Polarization Correction Effects in MODIS Terra L2 LSR Product",
+   "url": "https://www.earthdata.nasa.gov/data/alerts-outages/residual-polarization-correction-effects-modis-terra-l2-lsr-product",
+   "source": "earthdata",
+   "resolved": "TBD",
+   "platforms": [
+    "Terra"
+   ],
+   "missions": [
+    "modis"
+   ],
+   "lifecycle": false,
+   "cited": false
+  },
+  {
+   "date": "2026-07-06",
+   "title": "New Sentinel-1 Data Product Outage",
+   "url": "https://www.earthdata.nasa.gov/data/alerts-outages/new-sentinel-1-data-product-outage",
+   "source": "earthdata",
+   "resolved": "2026-07-07",
+   "platforms": [],
+   "missions": [
+    "s1"
+   ],
+   "lifecycle": false,
+   "cited": false
+  }
+ ]
+}
