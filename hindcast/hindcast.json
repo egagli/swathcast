@@ -1,0 +1,854 @@
+{
+  "generated_at": "2026-12-03T05:40:08+00:00",
+  "esa": [
+    {
+      "sensor": "nisar",
+      "lead": "(0, 30]",
+      "bases": 15,
+      "precision": 0.9910488825,
+      "recall": 0.9846076521,
+      "precision_same_mode": 0.9245293959,
+      "recall_same_mode": 0.9185205027,
+      "precision_same_mode_p10": 0.9001128449
+    },
+    {
+      "sensor": "nisar",
+      "lead": "(30, 60]",
+      "bases": 14,
+      "precision": 0.9832938389,
+      "recall": 0.9781166493,
+      "precision_same_mode": 0.9080773788,
+      "recall_same_mode": 0.9032962151,
+      "precision_same_mode_p10": 0.8775306573
+    },
+    {
+      "sensor": "nisar",
+      "lead": "(60, 90]",
+      "bases": 13,
+      "precision": 0.9765146289,
+      "recall": 0.969944652,
+      "precision_same_mode": 0.8943116241,
+      "recall_same_mode": 0.8882947079,
+      "precision_same_mode_p10": 0.851486459
+    },
+    {
+      "sensor": "nisar",
+      "lead": "(90, 120]",
+      "bases": 12,
+      "precision": 0.9732570417,
+      "recall": 0.9656871045,
+      "precision_same_mode": 0.8749560061,
+      "recall_same_mode": 0.8681506487,
+      "precision_same_mode_p10": 0.8458283677
+    },
+    {
+      "sensor": "sentinel-1",
+      "lead": "(0, 30]",
+      "bases": 70,
+      "precision": 0.9081217878,
+      "recall": 0.8310560392,
+      "precision_same_mode": 0.9012707466,
+      "recall_same_mode": 0.8247863964,
+      "precision_same_mode_p10": 0.7463189137
+    },
+    {
+      "sensor": "sentinel-1",
+      "lead": "(30, 60]",
+      "bases": 57,
+      "precision": 0.8306282381,
+      "recall": 0.7719804397,
+      "precision_same_mode": 0.8124062739,
+      "recall_same_mode": 0.7550450657,
+      "precision_same_mode_p10": 0.2825004752
+    },
+    {
+      "sensor": "sentinel-1",
+      "lead": "(60, 90]",
+      "bases": 48,
+      "precision": 0.7447275144,
+      "recall": 0.6889166914,
+      "precision_same_mode": 0.7149359098,
+      "recall_same_mode": 0.6613577074,
+      "precision_same_mode_p10": 0.1771936883
+    },
+    {
+      "sensor": "sentinel-1",
+      "lead": "(90, 120]",
+      "bases": 37,
+      "precision": 0.647883731,
+      "recall": 0.5690125298,
+      "precision_same_mode": 0.5974622537,
+      "recall_same_mode": 0.5247291948,
+      "precision_same_mode_p10": 0.1748570184
+    },
+    {
+      "sensor": "sentinel-2",
+      "lead": "(0, 30]",
+      "bases": 135,
+      "precision": 0.9323396478,
+      "recall": 0.9044761939,
+      "precision_same_mode": 0.9323396478,
+      "recall_same_mode": 0.9044761939,
+      "precision_same_mode_p10": 0.8009024233
+    },
+    {
+      "sensor": "sentinel-2",
+      "lead": "(30, 60]",
+      "bases": 128,
+      "precision": 0.895373556,
+      "recall": 0.8822330518,
+      "precision_same_mode": 0.895373556,
+      "recall_same_mode": 0.8822330518,
+      "precision_same_mode_p10": 0.6867291392
+    },
+    {
+      "sensor": "sentinel-2",
+      "lead": "(60, 90]",
+      "bases": 123,
+      "precision": 0.8422994665,
+      "recall": 0.8232515342,
+      "precision_same_mode": 0.8422994665,
+      "recall_same_mode": 0.8232515342,
+      "precision_same_mode_p10": 0.5085385201
+    },
+    {
+      "sensor": "sentinel-2",
+      "lead": "(90, 120]",
+      "bases": 114,
+      "precision": 0.8233016514,
+      "recall": 0.8175309069,
+      "precision_same_mode": 0.8233016514,
+      "recall_same_mode": 0.8175309069,
+      "precision_same_mode_p10": 0.4651263089
+    }
+  ],
+  "esa_by_platform": [
+    {
+      "sensor": "nisar",
+      "platform": "NISAR",
+      "lead": "(0, 30]",
+      "bases": 15,
+      "precision": 0.9910488825,
+      "recall": 0.9846076521,
+      "precision_same_mode": 0.9245293959,
+      "recall_same_mode": 0.9185205027,
+      "precision_same_mode_p10": 0.9001128449
+    },
+    {
+      "sensor": "nisar",
+      "platform": "NISAR",
+      "lead": "(30, 60]",
+      "bases": 14,
+      "precision": 0.9832938389,
+      "recall": 0.9781166493,
+      "precision_same_mode": 0.9080773788,
+      "recall_same_mode": 0.9032962151,
+      "precision_same_mode_p10": 0.8775306573
+    },
+    {
+      "sensor": "nisar",
+      "platform": "NISAR",
+      "lead": "(60, 90]",
+      "bases": 13,
+      "precision": 0.9765146289,
+      "recall": 0.969944652,
+      "precision_same_mode": 0.8943116241,
+      "recall_same_mode": 0.8882947079,
+      "precision_same_mode_p10": 0.851486459
+    },
+    {
+      "sensor": "nisar",
+      "platform": "NISAR",
+      "lead": "(90, 120]",
+      "bases": 12,
+      "precision": 0.9732570417,
+      "recall": 0.9656871045,
+      "precision_same_mode": 0.8749560061,
+      "recall_same_mode": 0.8681506487,
+      "precision_same_mode_p10": 0.8458283677
+    },
+    {
+      "sensor": "sentinel-1",
+      "platform": "S1A",
+      "lead": "(0, 30]",
+      "bases": 13,
+      "precision": 0.9345413526,
+      "recall": 0.9505318224,
+      "precision_same_mode": 0.929613685,
+      "recall_same_mode": 0.94551984,
+      "precision_same_mode_p10": 0.8673684168
+    },
+    {
+      "sensor": "sentinel-1",
+      "platform": "S1A",
+      "lead": "(30, 60]",
+      "bases": 9,
+      "precision": 0.8851766242,
+      "recall": 0.9322871473,
+      "precision_same_mode": 0.8771621081,
+      "recall_same_mode": 0.9238460858,
+      "precision_same_mode_p10": 0.8412144041
+    },
+    {
+      "sensor": "sentinel-1",
+      "platform": "S1A",
+      "lead": "(60, 90]",
+      "bases": 6,
+      "precision": 0.8425938762,
+      "recall": 0.957159916,
+      "precision_same_mode": 0.8321431144,
+      "recall_same_mode": 0.9452881821,
+      "precision_same_mode_p10": 0.8203085871
+    },
+    {
+      "sensor": "sentinel-1",
+      "platform": "S1A",
+      "lead": "(90, 120]",
+      "bases": 2,
+      "precision": 0.818044386,
+      "recall": 0.9542789491,
+      "precision_same_mode": 0.8054685907,
+      "recall_same_mode": 0.93960882,
+      "precision_same_mode_p10": 0.7976820165
+    },
+    {
+      "sensor": "sentinel-1",
+      "platform": "S1C",
+      "lead": "(0, 30]",
+      "bases": 33,
+      "precision": 0.8867936528,
+      "recall": 0.7999090946,
+      "precision_same_mode": 0.8785940525,
+      "recall_same_mode": 0.7925128589,
+      "precision_same_mode_p10": 0.529548697
+    },
+    {
+      "sensor": "sentinel-1",
+      "platform": "S1C",
+      "lead": "(30, 60]",
+      "bases": 28,
+      "precision": 0.7912788586,
+      "recall": 0.7074544416,
+      "precision_same_mode": 0.7649779801,
+      "recall_same_mode": 0.6839397563,
+      "precision_same_mode_p10": 0.1799354356
+    },
+    {
+      "sensor": "sentinel-1",
+      "platform": "S1C",
+      "lead": "(60, 90]",
+      "bases": 25,
+      "precision": 0.6610781757,
+      "recall": 0.5757985787,
+      "precision_same_mode": 0.6156366438,
+      "recall_same_mode": 0.5362190397,
+      "precision_same_mode_p10": 0.1744904262
+    },
+    {
+      "sensor": "sentinel-1",
+      "platform": "S1C",
+      "lead": "(90, 120]",
+      "bases": 22,
+      "precision": 0.5289305666,
+      "recall": 0.4385539546,
+      "precision_same_mode": 0.4519661366,
+      "recall_same_mode": 0.3747401816,
+      "precision_same_mode_p10": 0.1735568866
+    },
+    {
+      "sensor": "sentinel-1",
+      "platform": "S1D",
+      "lead": "(0, 30]",
+      "bases": 24,
+      "precision": 0.9204055281,
+      "recall": 0.8112222179,
+      "precision_same_mode": 0.914187655,
+      "recall_same_mode": 0.8057419414,
+      "precision_same_mode_p10": 0.7927561534
+    },
+    {
+      "sensor": "sentinel-1",
+      "platform": "S1D",
+      "lead": "(30, 60]",
+      "bases": 20,
+      "precision": 0.8524767721,
+      "recall": 0.7855932874,
+      "precision_same_mode": 0.8392217935,
+      "recall_same_mode": 0.7733782658,
+      "precision_same_mode_p10": 0.5063211271
+    },
+    {
+      "sensor": "sentinel-1",
+      "platform": "S1D",
+      "lead": "(60, 90]",
+      "bases": 17,
+      "precision": 0.8123834757,
+      "recall": 0.7600906442,
+      "precision_same_mode": 0.7948948174,
+      "recall_same_mode": 0.7437277245,
+      "precision_same_mode_p10": 0.5035711969
+    },
+    {
+      "sensor": "sentinel-1",
+      "platform": "S1D",
+      "lead": "(90, 120]",
+      "bases": 13,
+      "precision": 0.7759448527,
+      "recall": 0.7119126915,
+      "precision_same_mode": 0.7541146828,
+      "recall_same_mode": 0.6918839808,
+      "precision_same_mode_p10": 0.5049282701
+    },
+    {
+      "sensor": "sentinel-2",
+      "platform": "S2A",
+      "lead": "(0, 30]",
+      "bases": 45,
+      "precision": 0.8734219915,
+      "recall": 0.7671671306,
+      "precision_same_mode": 0.8734219915,
+      "recall_same_mode": 0.7671671306,
+      "precision_same_mode_p10": 0.3114441326
+    },
+    {
+      "sensor": "sentinel-2",
+      "platform": "S2A",
+      "lead": "(30, 60]",
+      "bases": 42,
+      "precision": 0.7859266699,
+      "recall": 0.6821870024,
+      "precision_same_mode": 0.7859266699,
+      "recall_same_mode": 0.6821870024,
+      "precision_same_mode_p10": 0.1017576087
+    },
+    {
+      "sensor": "sentinel-2",
+      "platform": "S2A",
+      "lead": "(60, 90]",
+      "bases": 41,
+      "precision": 0.7103352644,
+      "recall": 0.6152255686,
+      "precision_same_mode": 0.7103352644,
+      "recall_same_mode": 0.6152255686,
+      "precision_same_mode_p10": 0.256312658
+    },
+    {
+      "sensor": "sentinel-2",
+      "platform": "S2A",
+      "lead": "(90, 120]",
+      "bases": 38,
+      "precision": 0.6347087811,
+      "recall": 0.541118978,
+      "precision_same_mode": 0.6347087811,
+      "recall_same_mode": 0.541118978,
+      "precision_same_mode_p10": 0.2865068461
+    },
+    {
+      "sensor": "sentinel-2",
+      "platform": "S2B",
+      "lead": "(0, 30]",
+      "bases": 43,
+      "precision": 0.9393560396,
+      "recall": 0.9435761526,
+      "precision_same_mode": 0.9393560396,
+      "recall_same_mode": 0.9435761526,
+      "precision_same_mode_p10": 0.8852551641
+    },
+    {
+      "sensor": "sentinel-2",
+      "platform": "S2B",
+      "lead": "(30, 60]",
+      "bases": 41,
+      "precision": 0.8992341352,
+      "recall": 0.9063165978,
+      "precision_same_mode": 0.8992341352,
+      "recall_same_mode": 0.9063165978,
+      "precision_same_mode_p10": 0.7840120167
+    },
+    {
+      "sensor": "sentinel-2",
+      "platform": "S2B",
+      "lead": "(60, 90]",
+      "bases": 39,
+      "precision": 0.8649044359,
+      "recall": 0.8719224738,
+      "precision_same_mode": 0.8649044359,
+      "recall_same_mode": 0.8719224738,
+      "precision_same_mode_p10": 0.7095797388
+    },
+    {
+      "sensor": "sentinel-2",
+      "platform": "S2B",
+      "lead": "(90, 120]",
+      "bases": 36,
+      "precision": 0.8338974563,
+      "recall": 0.8430090546,
+      "precision_same_mode": 0.8338974563,
+      "recall_same_mode": 0.8430090546,
+      "precision_same_mode_p10": 0.6808389804
+    },
+    {
+      "sensor": "sentinel-2",
+      "platform": "S2C",
+      "lead": "(0, 30]",
+      "bases": 47,
+      "precision": 0.955082788,
+      "recall": 0.9438296586,
+      "precision_same_mode": 0.955082788,
+      "recall_same_mode": 0.9438296586,
+      "precision_same_mode_p10": 0.897754951
+    },
+    {
+      "sensor": "sentinel-2",
+      "platform": "S2C",
+      "lead": "(30, 60]",
+      "bases": 45,
+      "precision": 0.9186119685,
+      "recall": 0.9152040813,
+      "precision_same_mode": 0.9186119685,
+      "recall_same_mode": 0.9152040813,
+      "precision_same_mode_p10": 0.789432211
+    },
+    {
+      "sensor": "sentinel-2",
+      "platform": "S2C",
+      "lead": "(60, 90]",
+      "bases": 43,
+      "precision": 0.8844977706,
+      "recall": 0.8936440238,
+      "precision_same_mode": 0.8844977706,
+      "recall_same_mode": 0.8936440238,
+      "precision_same_mode_p10": 0.7070956336
+    },
+    {
+      "sensor": "sentinel-2",
+      "platform": "S2C",
+      "lead": "(90, 120]",
+      "bases": 40,
+      "precision": 0.8590751861,
+      "recall": 0.8729358519,
+      "precision_same_mode": 0.8590751861,
+      "recall_same_mode": 0.8729358519,
+      "precision_same_mode_p10": 0.6703106118
+    }
+  ],
+  "landsat": {
+    "scenes": 1789,
+    "path_rows": 40,
+    "window": [
+      "2025-12-03 01:51:09.242498+00:00",
+      "2026-12-02 11:16:28.843050+00:00"
+    ],
+    "acquired_on_calendar_date": 1.0,
+    "acquired_on_calendar_within_1d": 1.0,
+    "calendar_days_acquired": 0.9775956284153006,
+    "calendar_days_acquired_by_platform": {
+      "L8": 0.9672,
+      "L9": 0.988
+    },
+    "repeat_shift": [
+      {
+        "cycles": "(0, 1]",
+        "days": "16-16",
+        "n": 1703,
+        "median_abs_s": 5.481333017349243,
+        "p90_abs_s": 11.58150701522827,
+        "p99_abs_s": 19.22845817565919
+      },
+      {
+        "cycles": "(1, 2]",
+        "days": "32-32",
+        "n": 1625,
+        "median_abs_s": 11.779630899429321,
+        "p90_abs_s": 19.435521984100344,
+        "p99_abs_s": 27.252347736358644
+      },
+      {
+        "cycles": "(2, 4]",
+        "days": "48-64",
+        "n": 3010,
+        "median_abs_s": 19.698264479637146,
+        "p90_abs_s": 31.423354291915892,
+        "p99_abs_s": 40.85327207326889
+      },
+      {
+        "cycles": "(4, 8]",
+        "days": "80-128",
+        "n": 5065,
+        "median_abs_s": 33.36878800392151,
+        "p90_abs_s": 52.751853227615356,
+        "p99_abs_s": 61.71810964584349
+      },
+      {
+        "cycles": "(8, 12]",
+        "days": "144-192",
+        "n": 3790,
+        "median_abs_s": 36.21729838848114,
+        "p90_abs_s": 63.504674506187435,
+        "p99_abs_s": 70.71101039648057
+      },
+      {
+        "cycles": "(12, 16]",
+        "days": "208-256",
+        "n": 2528,
+        "median_abs_s": 17.90549600124359,
+        "p90_abs_s": 37.34707639217377,
+        "p99_abs_s": 51.58715993404389
+      },
+      {
+        "cycles": "(16, 23]",
+        "days": "272-368",
+        "n": 1416,
+        "median_abs_s": 11.258840441703796,
+        "p90_abs_s": 19.53306746482849,
+        "p99_abs_s": 26.109512186050406
+      }
+    ],
+    "sgp4": [
+      {
+        "days_from_epoch": "(0, 15]",
+        "n": 52,
+        "found": 0.9807692307692307,
+        "median_abs_s": 1.6868855953216553,
+        "p90_abs_s": 14.208589553833008
+      },
+      {
+        "days_from_epoch": "(15, 30]",
+        "n": 79,
+        "found": 0.9746835443037974,
+        "median_abs_s": 18.801373720169067,
+        "p90_abs_s": 28.996637153625493
+      },
+      {
+        "days_from_epoch": "(30, 60]",
+        "n": 152,
+        "found": 0.9736842105263158,
+        "median_abs_s": 48.1807336807251,
+        "p90_abs_s": 70.92606019973755
+      },
+      {
+        "days_from_epoch": "(60, 120]",
+        "n": 295,
+        "found": 0.5254237288135594,
+        "median_abs_s": 110.91624641418457,
+        "p90_abs_s": 169.2961839675903
+      },
+      {
+        "days_from_epoch": "(120, 240]",
+        "n": 595,
+        "found": 0.010084033613445379,
+        "median_abs_s": 252.53491401672363,
+        "p90_abs_s": 284.8142614364624
+      },
+      {
+        "days_from_epoch": "(240, 400]",
+        "n": 616,
+        "found": 0.0,
+        "median_abs_s": null,
+        "p90_abs_s": null
+      }
+    ]
+  },
+  "wide": [
+    {
+      "mission": "modis",
+      "platform": "Terra",
+      "lead": "(0, 30]",
+      "n": 253,
+      "median_abs_s": 707.676251314938,
+      "p90_abs_s": 760.5862596509138,
+      "median_cross_km": 427.7419369780321,
+      "p90_cross_km": 684.9543899991875
+    },
+    {
+      "mission": "modis",
+      "platform": "Terra",
+      "lead": "(30, 60]",
+      "n": 473,
+      "median_abs_s": 889.7404705237058,
+      "p90_abs_s": 940.1910451415048,
+      "median_cross_km": 224.2961213265799,
+      "p90_cross_km": 552.8137724067526
+    },
+    {
+      "mission": "modis",
+      "platform": "Terra",
+      "lead": "(60, 120]",
+      "n": 814,
+      "median_abs_s": 605.903620484559,
+      "p90_abs_s": 928.8541288993232,
+      "median_cross_km": 370.2906066801061,
+      "p90_cross_km": 663.8801497692035
+    },
+    {
+      "mission": "modis",
+      "platform": "Terra",
+      "lead": "(120, 240]",
+      "n": 1100,
+      "median_abs_s": 646.7468785118223,
+      "p90_abs_s": 929.2939160737051,
+      "median_cross_km": 310.5248811007388,
+      "p90_cross_km": 789.2034406484494
+    },
+    {
+      "mission": "modis",
+      "platform": "Terra",
+      "lead": "(240, 400]",
+      "n": 396,
+      "median_abs_s": 688.8478909447883,
+      "p90_abs_s": 929.2687308384427,
+      "median_cross_km": 467.1332821020462,
+      "p90_cross_km": 1042.1115154468189
+    },
+    {
+      "mission": "modis",
+      "platform": "Aqua",
+      "lead": "(0, 30]",
+      "n": 253,
+      "median_abs_s": 892.2852170929768,
+      "p90_abs_s": 941.4736636916268,
+      "median_cross_km": 237.0994326187114,
+      "p90_cross_km": 598.1826412688379
+    },
+    {
+      "mission": "modis",
+      "platform": "Aqua",
+      "lead": "(30, 60]",
+      "n": 473,
+      "median_abs_s": 549.9139293103243,
+      "p90_abs_s": 866.286769007342,
+      "median_cross_km": 439.85412931760305,
+      "p90_cross_km": 713.8421313574182
+    },
+    {
+      "mission": "modis",
+      "platform": "Aqua",
+      "lead": "(60, 120]",
+      "n": 814,
+      "median_abs_s": 726.8850699445774,
+      "p90_abs_s": 932.0392630274393,
+      "median_cross_km": 301.87138154886156,
+      "p90_cross_km": 766.1794553126075
+    },
+    {
+      "mission": "modis",
+      "platform": "Aqua",
+      "lead": "(120, 240]",
+      "n": 1100,
+      "median_abs_s": 664.6221511717072,
+      "p90_abs_s": 922.5962763167086,
+      "median_cross_km": 507.05737967476773,
+      "p90_cross_km": 1035.5056071378983
+    },
+    {
+      "mission": "modis",
+      "platform": "Aqua",
+      "lead": "(240, 400]",
+      "n": 396,
+      "median_abs_s": 685.5251321325879,
+      "p90_abs_s": 925.2137649634672,
+      "median_cross_km": 835.5516658609008,
+      "p90_cross_km": 1468.2792573250208
+    },
+    {
+      "mission": "viirs",
+      "platform": "N20",
+      "lead": "(0, 30]",
+      "n": 207,
+      "median_abs_s": 19.487912708975067,
+      "p90_abs_s": 32.933325375882895,
+      "median_cross_km": 3.0803075950966905,
+      "p90_cross_km": 6.265726313956202
+    },
+    {
+      "mission": "viirs",
+      "platform": "N20",
+      "lead": "(30, 60]",
+      "n": 387,
+      "median_abs_s": 45.28338938664704,
+      "p90_abs_s": 83.8172769925116,
+      "median_cross_km": 7.5790267413337125,
+      "p90_cross_km": 15.924039764313326
+    },
+    {
+      "mission": "viirs",
+      "platform": "N20",
+      "lead": "(60, 120]",
+      "n": 666,
+      "median_abs_s": 99.26693677081664,
+      "p90_abs_s": 174.5283777128975,
+      "median_cross_km": 17.359097806685327,
+      "p90_cross_km": 32.697925425021346
+    },
+    {
+      "mission": "viirs",
+      "platform": "N20",
+      "lead": "(120, 240]",
+      "n": 900,
+      "median_abs_s": 233.97352581683953,
+      "p90_abs_s": 297.45681125227594,
+      "median_cross_km": 37.80895740636771,
+      "p90_cross_km": 83.02278697185342
+    },
+    {
+      "mission": "viirs",
+      "platform": "N20",
+      "lead": "(240, 400]",
+      "n": 324,
+      "median_abs_s": 350.9315296878493,
+      "p90_abs_s": 395.250112973075,
+      "median_cross_km": 73.07977775758047,
+      "p90_cross_km": 152.80154074895668
+    },
+    {
+      "mission": "viirs",
+      "platform": "N21",
+      "lead": "(0, 30]",
+      "n": 207,
+      "median_abs_s": 7.5112011659458995,
+      "p90_abs_s": 16.264794664299014,
+      "median_cross_km": 2.4551245928802365,
+      "p90_cross_km": 7.474242067913032
+    },
+    {
+      "mission": "viirs",
+      "platform": "N21",
+      "lead": "(30, 60]",
+      "n": 387,
+      "median_abs_s": 15.81444498517999,
+      "p90_abs_s": 36.5654738888718,
+      "median_cross_km": 5.3453812758919454,
+      "p90_cross_km": 15.92673404181397
+    },
+    {
+      "mission": "viirs",
+      "platform": "N21",
+      "lead": "(60, 120]",
+      "n": 666,
+      "median_abs_s": 23.463743336801933,
+      "p90_abs_s": 53.19931051271605,
+      "median_cross_km": 10.622607834936293,
+      "p90_cross_km": 26.151648744284522
+    },
+    {
+      "mission": "viirs",
+      "platform": "N21",
+      "lead": "(120, 240]",
+      "n": 900,
+      "median_abs_s": 30.89569971147729,
+      "p90_abs_s": 49.77802300377676,
+      "median_cross_km": 9.424590671949648,
+      "p90_cross_km": 28.38582186208355
+    },
+    {
+      "mission": "viirs",
+      "platform": "N21",
+      "lead": "(240, 400]",
+      "n": 324,
+      "median_abs_s": 33.26236423835665,
+      "p90_abs_s": 59.118974430069784,
+      "median_cross_km": 5.493047393748399,
+      "p90_cross_km": 19.158292179738194
+    },
+    {
+      "mission": "sentinel-3",
+      "platform": "S3A",
+      "lead": "(0, 30]",
+      "n": 260,
+      "median_abs_s": 1.0,
+      "p90_abs_s": 3.0,
+      "median_cross_km": null,
+      "p90_cross_km": null
+    },
+    {
+      "mission": "sentinel-3",
+      "platform": "S3A",
+      "lead": "(30, 60]",
+      "n": 240,
+      "median_abs_s": 1.5,
+      "p90_abs_s": 4.0,
+      "median_cross_km": null,
+      "p90_cross_km": null
+    },
+    {
+      "mission": "sentinel-3",
+      "platform": "S3A",
+      "lead": "(60, 120]",
+      "n": 420,
+      "median_abs_s": 2.0,
+      "p90_abs_s": 7.0,
+      "median_cross_km": null,
+      "p90_cross_km": null
+    },
+    {
+      "mission": "sentinel-3",
+      "platform": "S3A",
+      "lead": "(120, 240]",
+      "n": 600,
+      "median_abs_s": 3.0,
+      "p90_abs_s": 11.0,
+      "median_cross_km": null,
+      "p90_cross_km": null
+    },
+    {
+      "mission": "sentinel-3",
+      "platform": "S3A",
+      "lead": "(240, 400]",
+      "n": 300,
+      "median_abs_s": 6.0,
+      "p90_abs_s": 10.0,
+      "median_cross_km": null,
+      "p90_cross_km": null
+    },
+    {
+      "mission": "sentinel-3",
+      "platform": "S3B",
+      "lead": "(0, 30]",
+      "n": 245,
+      "median_abs_s": 1.0,
+      "p90_abs_s": 4.0,
+      "median_cross_km": null,
+      "p90_cross_km": null
+    },
+    {
+      "mission": "sentinel-3",
+      "platform": "S3B",
+      "lead": "(30, 60]",
+      "n": 224,
+      "median_abs_s": 2.0,
+      "p90_abs_s": 4.0,
+      "median_cross_km": null,
+      "p90_cross_km": null
+    },
+    {
+      "mission": "sentinel-3",
+      "platform": "S3B",
+      "lead": "(60, 120]",
+      "n": 388,
+      "median_abs_s": 3.0,
+      "p90_abs_s": 7.0,
+      "median_cross_km": null,
+      "p90_cross_km": null
+    },
+    {
+      "mission": "sentinel-3",
+      "platform": "S3B",
+      "lead": "(120, 240]",
+      "n": 568,
+      "median_abs_s": 5.0,
+      "p90_abs_s": 7.0,
+      "median_cross_km": null,
+      "p90_cross_km": null
+    },
+    {
+      "mission": "sentinel-3",
+      "platform": "S3B",
+      "lead": "(240, 400]",
+      "n": 292,
+      "median_abs_s": 3.0,
+      "p90_abs_s": 6.0,
+      "median_cross_km": null,
+      "p90_cross_km": null
+    }
+  ]
+}
