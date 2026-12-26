@@ -1,0 +1,121 @@
+{
+  "generated_at": "2026-12-26T17:28:35Z",
+  "sources": {
+    "cdse_s3": {
+      "consecutive_failures": 0,
+      "details": {
+        "skipped_too_old": 0,
+        "window_end": "2026-12-26T17:28:35Z",
+        "window_start": "2026-12-26T13:28:38Z"
+      },
+      "failing_since_utc": null,
+      "granules_found": 75,
+      "granules_polled": 237,
+      "last_attempt_utc": "2026-12-26T17:28:35Z",
+      "last_error": "SourceError: CDSE OData count HTTP 403: {\"status\":\"error\",\"data\":{\"message\":\"This request was rejected due to a violation. Please consult with your administrator, and provide this reference ID:  9047016162993392433\"}}",
+      "last_error_utc": "2026-10-30T19:26:56Z",
+      "last_success_utc": "2026-12-26T17:28:35Z"
+    },
+    "cdse_s3_efr_ntc": {
+      "consecutive_failures": 0,
+      "details": {
+        "newly_seen": 16
+      },
+      "failing_since_utc": null,
+      "granules_found": 16,
+      "granules_polled": 464,
+      "last_attempt_utc": "2026-12-26T17:28:35Z",
+      "last_error": "SourceError: CDSE OData HTTP 403: {\"status\":\"error\",\"data\":{\"message\":\"This request was rejected due to a violation. Please consult with your administrator, and provide this reference ID:  9047016163014933992\"}}",
+      "last_error_utc": "2026-10-30T19:26:56Z",
+      "last_success_utc": "2026-12-26T17:28:35Z"
+    },
+    "cdse_s3_lfr": {
+      "consecutive_failures": 0,
+      "details": {
+        "newly_seen": 23
+      },
+      "failing_since_utc": null,
+      "granules_found": 23,
+      "granules_polled": 23,
+      "last_attempt_utc": "2026-12-26T17:28:35Z",
+      "last_error": "InvalidIndexError: S3B_OL_1_EFR_20261016T113640_125_365_3420    17630\nS3B_OL_1_EFR_20261016T113640_125_365_3420    17631\ndtype: int64",
+      "last_error_utc": "2026-10-16T23:31:57Z",
+      "last_success_utc": "2026-12-26T17:28:35Z"
+    },
+    "cdse_s3_lst": {
+      "consecutive_failures": 0,
+      "details": {
+        "newly_seen": 57
+      },
+      "failing_since_utc": null,
+      "granules_found": 57,
+      "granules_polled": 61,
+      "last_attempt_utc": "2026-12-26T17:28:35Z",
+      "last_error": "SourceError: CDSE OData HTTP 403: {\"status\":\"error\",\"data\":{\"message\":\"This request was rejected due to a violation. Please consult with your administrator, and provide this reference ID:  9047016162989012932\"}}",
+      "last_error_utc": "2026-10-30T19:26:56Z",
+      "last_success_utc": "2026-12-26T17:28:35Z"
+    },
+    "cdse_s3_rbt_ntc": {
+      "consecutive_failures": 0,
+      "details": {
+        "newly_seen": 0
+      },
+      "failing_since_utc": null,
+      "granules_found": 0,
+      "granules_polled": 1499,
+      "last_attempt_utc": "2026-12-26T17:28:35Z",
+      "last_error": "SourceError: CDSE OData HTTP 403: {\"status\":\"error\",\"data\":{\"message\":\"This request was rejected due to a violation. Please consult with your administrator, and provide this reference ID:  9047016163022268391\"}}",
+      "last_error_utc": "2026-10-30T19:26:56Z",
+      "last_success_utc": "2026-12-26T17:28:35Z"
+    },
+    "eumetsat_s3_efr": {
+      "consecutive_failures": 0,
+      "details": {
+        "newly_seen": 20
+      },
+      "failing_since_utc": null,
+      "granules_found": 20,
+      "granules_polled": 20,
+      "last_attempt_utc": "2026-12-26T17:28:35Z",
+      "last_error": "ConnectionError: HTTPSConnectionPool(host='api.eumetsat.int', port=443): Max retries exceeded with url: /data/search-products/1.0.0/os?format=json&pi=EO%3AEUM%3ADAT%3A0409&dtstart=2026-11-18T06%3A47%3A36Z&dtend=2026-11-18T08%3A25%3A17Z&si=0&c=500 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='api.eumetsat.int', port=443): Read timed out. (read timeout=120)\"))",
+      "last_error_utc": "2026-11-18T10:34:12Z",
+      "last_success_utc": "2026-12-26T17:28:35Z"
+    },
+    "pc_s3_lfr": {
+      "consecutive_failures": 0,
+      "details": {
+        "newly_seen": 0
+      },
+      "failing_since_utc": null,
+      "granules_found": 0,
+      "granules_polled": 592,
+      "last_attempt_utc": "2026-12-26T17:28:35Z",
+      "last_error": "RetryError: HTTPSConnectionPool(host='planetarycomputer.microsoft.com', port=443): Max retries exceeded with url: /api/stac/v1/search (Caused by ResponseError('too many 429 error responses'))",
+      "last_error_utc": "2026-12-14T01:39:30Z",
+      "last_success_utc": "2026-12-26T17:28:35Z"
+    },
+    "pc_s3_lst": {
+      "consecutive_failures": 0,
+      "details": {
+        "newly_seen": 0
+      },
+      "failing_since_utc": null,
+      "granules_found": 0,
+      "granules_polled": 1781,
+      "last_attempt_utc": "2026-12-26T17:28:35Z",
+      "last_error": "RetryError: HTTPSConnectionPool(host='planetarycomputer.microsoft.com', port=443): Max retries exceeded with url: /api/stac/v1/search (Caused by ResponseError('too many 429 error responses'))",
+      "last_error_utc": "2026-12-14T01:39:30Z",
+      "last_success_utc": "2026-12-26T17:28:35Z"
+    }
+  },
+  "this_run": {
+    "cdse_s3": "ok",
+    "cdse_s3_efr_ntc": "ok",
+    "cdse_s3_lfr": "ok",
+    "cdse_s3_lst": "ok",
+    "cdse_s3_rbt_ntc": "ok",
+    "eumetsat_s3_efr": "ok",
+    "pc_s3_lfr": "ok",
+    "pc_s3_lst": "ok"
+  }
+}
